@@ -21,6 +21,8 @@ with tab1:
 
     st.plotly_chart(fig)
 
+    
+
 with tab2:
     st.header("Power-Data")
 

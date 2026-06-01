@@ -148,7 +148,8 @@ def add_zones(df_activity, hr_max):
     df["zone_4"] = df["zone"] == "Zone 4"
     df["zone_5"] = df["zone"] == "Zone 5"
 
-    return df 
+    return df  
+
 
 
 

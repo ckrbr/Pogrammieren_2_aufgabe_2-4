@@ -19,7 +19,7 @@ Visulaisierung mit Plotly.
 
 ## Installation und Start 
 
-Voraussetzungen: **Python 3.14**, **UV**. 
+Voraussetzungen: **Python 3.14**, **uv**. 
 
 '''bash 
 uv install 
